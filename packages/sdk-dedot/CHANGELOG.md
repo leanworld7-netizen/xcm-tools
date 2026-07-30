@@ -1,5 +1,22 @@
 # Changelog
 
+## [14.0.1](https://github.com/paraspell/xcm-tools/compare/sdk-dedot-v14.0.0...sdk-dedot-v14.0.1) (2026-07-30)
+
+
+### Code Refactoring
+
+* **xcm-api:** Simplify error handling with new ParaSpell error class ✨ ([8bd3eb6](https://github.com/paraspell/xcm-tools/commit/8bd3eb6b9f27ed51fb1bc0c2535a945d73332d25))
+
+
+### Tests
+
+* **sdk-dedot:** Add missing tests and Codecov upload 🧪 ([4ca3f33](https://github.com/paraspell/xcm-tools/commit/4ca3f33c0b14606fe82ef210d35d83927206428f))
+
+
+### Build System
+
+* Setup OIDC 🪄 ([c296f42](https://github.com/paraspell/xcm-tools/commit/c296f42068890786c802bb6e8301ed6916f8454b))
+
 ## [14.0.0](https://github.com/paraspell/xcm-tools/compare/sdk-dedot-v13.11.0...sdk-dedot-v14.0.0) (2026-07-20)
 
 

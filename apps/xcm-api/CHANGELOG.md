@@ -1,5 +1,12 @@
 # Changelog
 
+## [14.0.1](https://github.com/paraspell/xcm-tools/compare/xcm-api-v14.0.0...xcm-api-v14.0.1) (2026-07-30)
+
+
+### Code Refactoring
+
+* **xcm-api:** Simplify error handling with new ParaSpell error class ✨ ([8bd3eb6](https://github.com/paraspell/xcm-tools/commit/8bd3eb6b9f27ed51fb1bc0c2535a945d73332d25))
+
 ## [14.0.0](https://github.com/paraspell/xcm-tools/compare/xcm-api-v13.11.0...xcm-api-v14.0.0) (2026-07-20)
 
 
